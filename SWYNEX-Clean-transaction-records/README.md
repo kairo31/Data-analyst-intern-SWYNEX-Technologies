@@ -10,7 +10,6 @@ Simulated retail profitability project for the **Data Analyst Internship** at Sw
 - `Task 1/task01_clean_transactions.ipynb` — Reproducible Google Colab / Python notebook.
 - `Task 1/README.md` — Project documentation (this file).
 
-*(Note: Add `quality-log.csv` and `validation-results.csv` to the repo once exported from the notebook.)*
 
 ## Tools & Setup
 - **Environment:** Google Colab (Python 3)
